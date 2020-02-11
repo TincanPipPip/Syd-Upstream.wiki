@@ -20,7 +20,7 @@ e.g.
 terminus site:create --org 6fd67fed-73b4-4aec-b1b2-b4b96ef29e22 --region EU -- untitled "Un.Titled" 7260affc-993e-449c-aa6f-4840045fc73c
 ```
 
-- From the Pantheon dashboard open the dev url (`Visit Development Site`) - https://dev-<site_name>.pantheonsite.io/
+- From the Pantheon dashboard open the dev url (`Visit Development Site`)
 - Install Drupal as normal, saving login info to a new TClients Site (ensure that 'Check for updates automatically' is unchecked).
 - On your local machine run:
 ```
@@ -36,3 +36,5 @@ terminus drush untitled.dev -- cim -y
 - Once complete, change the site to run on `Git` mode from the Pantheon dashboard
 - Get the repo url and clone to your local machine
 - Create `<root>/sites/default/settings.local.php` & `<root>/sites/development.services.yml` adding the code from [here](https://github.com/TincanPipPip/Syd-Upstream/wiki/D8-Local-development)
+- Get the Hash Salt from [Pantheon](https://github.com/TincanPipPip/Syd-Upstream/wiki/Terminus-useful-commands) and add to `settings.local.php`
+- Download the DB from Pantheon, import locally
