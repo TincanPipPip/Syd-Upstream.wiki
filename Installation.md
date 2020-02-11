@@ -1,10 +1,10 @@
 ### Requirements
 
 - Drush 8.x
-- Local AMP stack setup (e.g. LAMP, MAMP, XAMPP)
+- Local AMP stack setup (e.g. LAMP, MAMP, XAMPP etc)
 - Composer
 - Node.js
-- Gulp.js
+- Terminus
 
 ### Installation
 
