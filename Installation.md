@@ -35,6 +35,6 @@ terminus drush untitled.dev -- cim -y
 - On the site, rebuild user permissions when prompted
 - Once complete, change the site to run on `Git` mode from the Pantheon dashboard
 - Get the repo url and clone to your local machine
-- Create `<root>/sites/default/settings.local.php` & `<root>/sites/development.services.yml` adding the code from [here](https://github.com/TincanPipPip/Syd-Upstream/wiki/D8-Local-development)
+- Create `<root>/sites/default/settings.local.php` & update `<root>/sites/development.services.yml` adding the code from [here](https://github.com/TincanPipPip/Syd-Upstream/wiki/D8-Local-development)
 - Get the Hash Salt from [Pantheon](https://github.com/TincanPipPip/Syd-Upstream/wiki/Terminus-useful-commands) and add to `settings.local.php`
 - Download the DB from Pantheon, import locally
