@@ -7,7 +7,7 @@
 
 - Removal of unnecessary default Drupal modules & settings
 - Removal of default content types, leaving `page` and `homepage`.
-- Creation of standard content toolkit entities ([more info](#content-toolkit))
+- Creation of standard content toolkit entities ([more info](https://github.com/TincanPipPip/Syd-Upstream/wiki/Content-toolkit))
 - Text formats / WYSIWYG setup & config
 - Editor, Super Editor & Administrator roles setup & given basic permissions
 - Default node path structure setup
