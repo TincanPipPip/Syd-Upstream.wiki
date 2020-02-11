@@ -21,7 +21,7 @@ terminus site:create --org 6fd67fed-73b4-4aec-b1b2-b4b96ef29e22 --region EU -- u
 ```
 
 - From the Pantheon dashboard open the dev url (`Visit Development Site`)
-- Install Drupal as normal, saving login info to a new TClients Site (ensure that 'Check for updates automatically' is unchecked).
+- Install Drupal as normal, saving login info to a new TClients Site
 - On your local machine run:
 ```
 terminus drush <site_name>.dev -- config-set "system.site" uuid "c5930f40-0328-4218-bf9e-6ab7c21a210b" -y
