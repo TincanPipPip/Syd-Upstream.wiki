@@ -9,6 +9,7 @@
 ### Installation
 
 - Create your local project root folder, and run:
+## Basic Syd
 
 ```
 terminus site:create --org 6fd67fed-73b4-4aec-b1b2-b4b96ef29e22 --region EU -- <site_name> <label> 7260affc-993e-449c-aa6f-4840045fc73c
@@ -18,6 +19,17 @@ e.g.
 
 ```
 terminus site:create --org 6fd67fed-73b4-4aec-b1b2-b4b96ef29e22 --region EU -- untitled "Un.Titled" 7260affc-993e-449c-aa6f-4840045fc73c
+```
+
+## Syd Spektrix
+```
+terminus site:create --org 6fd67fed-73b4-4aec-b1b2-b4b96ef29e22 --region EU -- <site_name> <label> f283407f-99b2-43cf-b684-df81927a7a8b
+```
+
+e.g.
+
+```
+terminus site:create --org 6fd67fed-73b4-4aec-b1b2-b4b96ef29e22 --region EU -- untitled "Un.Titled" f283407f-99b2-43cf-b684-df81927a7a8b
 ```
 
 - From the Pantheon dashboard open the dev url (`Visit Development Site`)
