@@ -1,9 +1,9 @@
-[Home](Home)
-[Installation](Installation)
+* [Home](Home)
+* [Installation](Installation)
 
 ## Info
-[Content Toolkit](Content-toolkit)
+* [Content Toolkit](Content-toolkit)
 
 ## Helpers
-[D8 Local development](D8-Local-development)
-[Terminus useful commands](Terminus-useful-commands)
+* [D8 Local development](D8-Local-development)
+* [Terminus useful commands](Terminus-useful-commands)
