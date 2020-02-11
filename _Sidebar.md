@@ -1,6 +1,7 @@
 # Syd Upstream
 * [Home](Home)
 * [Installation](Installation)
+* [Spektrix](Spektrix)
 
 ## Info
 * [Content Toolkit](Content-toolkit)
