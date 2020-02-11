@@ -18,6 +18,3 @@
 - Default admin theme setup & configured (Adminimal)
 - Unnecessary Drupal blocks removed
 - Common contrib modules installed
-
-Get hash salt via Terminus:
-`terminus drush **SITE**.dev -- ev 'return getenv("DRUPAL_HASH_SALT")'`
