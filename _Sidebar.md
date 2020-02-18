@@ -5,6 +5,7 @@
 
 ## Info
 * [Content Toolkit](Content-toolkit)
+* [Workflows](Workflows)
 
 ## Helpers
 * [D8 Local development](D8-Local-development)
