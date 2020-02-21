@@ -25,8 +25,7 @@ $settings['hash_salt'] = '';
 
 ini_set('error_reporting', E_ERROR);
 ```
-**Note**
-Ensure you place the correct `['hash_salt']` from `settings.php`
+**Note:** Ensure you place the correct `['hash_salt']` from `settings.php`
 
 ## Development.services.yml
 ```yml
@@ -44,5 +43,4 @@ services:
   cache.backend.null:
     class: Drupal\Core\Cache\NullBackendFactory
 ```
-**Note**
-Ensure you `git update-index --assume-unchanged <path-to>/development.services.yml` locally to prevent the settings staying in the repo
+**Note:** Ensure you `git update-index --assume-unchanged <path-to>/development.services.yml` locally to prevent the settings staying in the repo
