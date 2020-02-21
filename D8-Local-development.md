@@ -25,6 +25,8 @@ $settings['hash_salt'] = '';
 
 ini_set('error_reporting', E_ERROR);
 ```
+**Note**
+Ensure you place the correct `['hash_salt']` from `settings.php`
 
 ## Development.services.yml
 ```yml
