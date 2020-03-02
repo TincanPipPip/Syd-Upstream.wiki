@@ -2,7 +2,7 @@
 * [Home](Home)
 * [Installation](Installation)
 * [Spektrix](Spektrix)
-* [Updating Syd](Updating-Syd)
+* [Updating Syd](Updating-Syd-&-Syd-Spektrix-Upstreams)
 
 ## Info
 * [Content Toolkit](Content-toolkit)
