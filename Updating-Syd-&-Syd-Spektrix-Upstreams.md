@@ -1,4 +1,3 @@
-# Updating Syd & Syd Spektrix Upstreams
 ## Setup
 - Setup this repo as a blank local D8 site
 - Ensure local dev files [aren't tracked](https://github.com/TincanPipPip/Syd-Upstream/wiki/D8-Local-development) 
