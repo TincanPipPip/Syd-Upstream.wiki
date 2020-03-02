@@ -2,7 +2,11 @@
 ## Setup
 - Setup this repo as a blank local D8 site
 - Ensure local dev files [aren't tracked](https://github.com/TincanPipPip/Syd-Upstream/wiki/D8-Local-development) 
-- Add a remote to the Spektrix Upstream repo `git remote add spektrix git@github.com:TincanPipPip/Syd-Upstream-Spektrix.git`
+- Add a remote to the Spektrix Upstream repo:
+```
+git checkout spektrix
+git remote add spektrix git@github.com:TincanPipPip/Syd-Upstream-Spektrix.git
+```
 
 ## Notes
 - There are 2 branches: `master` and `spektrix`. Syd Spektrix is run from a separate repo, so all changes must be pushed both to this repo and the Syd Spektrix repo
