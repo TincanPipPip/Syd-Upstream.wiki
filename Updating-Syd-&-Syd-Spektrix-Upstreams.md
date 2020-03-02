@@ -20,5 +20,5 @@ git remote add spektrix git@github.com:TincanPipPip/Syd-Upstream-Spektrix.git
 git checkout spektrix
 git merge master
 git push
-git push spektrix master
+git push spektrix spektrix:master
 ```
