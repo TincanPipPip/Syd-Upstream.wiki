@@ -24,6 +24,12 @@ $databases['default']['default'] = array (
 $settings['hash_salt'] = '';
 
 ini_set('error_reporting', E_ERROR);
+
+require_once DRUPAL_ROOT . '/modules/contrib/devel/kint/kint/Kint.class.php';
+if (class_exists('Kint')){
+  // Set the maxlevels to prevent out-of-memory. Currently there doesn't seem to be a cleaner way to set this:
+  Kint::$maxLevels = 3;
+}
 ```
 **Note:** Ensure you place the correct `['hash_salt']` from `settings.php`
 
