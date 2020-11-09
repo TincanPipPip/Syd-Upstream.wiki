@@ -43,3 +43,9 @@ terminus drush untitled.dev -- cim -y
 git update-index --assume-unchanged sites/development.services.yml 
 ```
 - Download the DB from Pantheon, import locally
+
+## Theming
+- Run `npm i` from the site root directory
+- Set your local domain in `webpack.mix.js` L:19
+- Run `npm start` to begin local development
+- Run `npm run-script production` before adding/commiting/pushing to the repo
